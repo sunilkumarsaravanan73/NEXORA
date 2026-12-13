@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080f20">
+  <title>NEXORA - Global Platform</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #080f20;
+      color: white;
+    }
+
+    header {
+      padding: 22px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #26334d;
+    }
+
+    .logo {
+      font-size: 28px;
+      font-weight: bold;
+      color: #55c8ff;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+    }
+
+    .hero {
+      min-height: 75vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    .hero h1 {
+      font-size: clamp(40px, 8vw, 75px);
+      margin-bottom: 20px;
+    }
+
+    .hero h1 span {
+      color: #55c8ff;
+    }
+
+    .hero p {
+      max-width: 600px;
+      color: #bdc9dc;
+      font-size: 18px;
+      line-height: 1.7;
+    }
+
+    button {
+      margin-top: 30px;
+      padding: 15px 35px;
+      border: none;
+      border-radius: 30px;
+      background: #168eea;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .features {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      padding: 40px 8% 70px;
+    }
+
+    .feature {
+      background: #14213a;
+      padding: 30px;
+      border-radius: 15px;
+      flex: 1 1 220px;
+      max-width: 320px;
+      text-align: center;
+    }
+
+    .feature h2 {
+      color: #55c8ff;
+      margin-bottom: 12px;
+    }
+
+    .feature p {
+      color: #bdc9dc;
+      line-height: 1.6;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #9eacc2;
+      border-top: 1px solid #26334d;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">NEXORA</div>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#features">Features</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+
+    <h1>Welcome to <span>NEXORA</span></h1>
+
+    <p>
+      One Platform. Endless Possibilities.
+      A Connected World.
+
+      Discover a smarter digital experience
+      designed for people around the globe.
+    </p>
+
+    <button onclick="showMessage()">
+      Get Started
+    </button>
+
+  </section>
+
+  <section class="features" id="features">
+
+    <div class="feature">
+      <h2>AI Assistant</h2>
+      <p>Smart digital assistance for everyone.</p>
+    </div>
+
+    <div class="feature">
+      <h2>Global Community</h2>
+      <p>Connect with people around the world.</p>
+    </div>
+
+    <div class="feature">
+      <h2>Learning Hub</h2>
+      <p>Explore knowledge and learn new skills.</p>
+    </div>
+
+    <div class="feature">
+      <h2>Communication</h2>
+      <p>Connect across languages and cultures.</p>
+    </div>
+
+    <div class="feature">
+      <h2>Smart Tools</h2>
+      <p>Discover useful everyday digital tools.</p>
+    </div>
+
+  </section>
+
+  <footer>
+    © 2026 NEXORA. All rights reserved.
+  </footer>
+
+  <script>
+    function showMessage() {
+      alert("Welcome to NEXORA! Your journey starts here.");
+    }
+  </script>
+
+</body>
+</html>
